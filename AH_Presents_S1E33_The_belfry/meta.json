@@ -1,0 +1,20 @@
+{
+  "title": "AH_Presents_S1E33_The_belfry",
+  "description": "",
+  "tags": [],
+  "sourceFile": "AH_Presents_S1E33_The_belfry.avi",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "AH_Presents_S1E33_The_belfry.srt",
+      "cues": 261,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T12:54:07Z"
+}
