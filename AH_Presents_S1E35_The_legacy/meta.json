@@ -1,0 +1,20 @@
+{
+  "title": "AH_Presents_S1E35_The_legacy",
+  "description": "",
+  "tags": [],
+  "sourceFile": "AH_Presents_S1E35_The_legacy.avi",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "AH_Presents_S1E35_The_legacy.srt",
+      "cues": 455,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T12:59:00Z"
+}
